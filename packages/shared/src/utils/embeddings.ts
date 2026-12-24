@@ -1,10 +1,9 @@
 import { VoyageAIClient } from "voyageai";
 import { logger } from "../logging/index.js";
 
-/** Dimension of every stored embedding. Must match the `vector(1536)` columns. */
 export const EMBEDDING_DIMENSIONS = 1536;
 
-/** Default VoyageAI model. `voyage-code-2` outputs 1536 dims out of the box. */
+/** Default VoyageAI model. */
 export const VOYAGE_EMBEDDING_MODEL = "voyage-code-2";
 
 export interface EmbedTextsOptions {
@@ -46,7 +45,11 @@ export const embedTexts = async (
 
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
-      const response = await client.embed({ input: values, model });
+      const response = await client.embed({
+        input: values,
+        model,
+        outputDimension: EMBEDDING_DIMENSIONS,
+      });
       const vectors = response.data?.map((item) => item?.embedding ?? []) ?? [];
 
       if (
