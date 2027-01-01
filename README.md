@@ -123,14 +123,11 @@ When you interact with a recommendation, we ingest that event into your personal
 
 ## Roadmap
 
-- [x] Semantic issue matching
-- [x] Autonomous background agent (Inngest)
-- [x] Contributor memory with Cognee
-- [ ] Dashboard AI Assistant
-- [ ] Notion integration 
-- [ ] Dynamic per-user scheduling
-- [ ] Program modes — GSoC, LFX, Hacktoberfest
-- [ ] WhatsApp / push notifications
+- [ ]  Migrate UI from dashboard-focused to AI chat-focused
+- [ ]  Build tools for AI Agents (Internet Search, GitHub API, Web Scraping)
+- [ ]  Write Skill files for GSOC, LFX (include  resources, previous year data)
+- [ ]  Migrate embedding from 1536 dimensions to 1024 dimensions
+- [ ]  Create Discord Community, WhatsApp Community
 
 ## Contributing
 
